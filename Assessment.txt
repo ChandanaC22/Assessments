@@ -1,0 +1,81 @@
+1.Pattern
+
+package com.cambridge.Test;
+import java.util.Scanner;
+public class Pattern {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.print("enter a number:");
+		int n=sc.nextInt();
+		for(int i=1;i<=n;i++) {
+			for( int j=1;j<=i;j++) {
+				System.out.print(j + " ");
+				
+			}
+			System.out.println();
+		}
+	}
+	
+}
+
+**********************************************************************************
+
+2. pyramid
+
+package com.cambridge.Test;
+import java.util.Scanner;
+public class Pyramid {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.print("enter a number:");
+		int n=sc.nextInt();
+		for(int i=1;i<=n;i++) {
+			for(int j=i;j<n;j++) {
+				System.out.print(" ");
+			}
+			for(int k=1;k<=2*i-1;k++) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+	
+	}
+
+}
+
+
+*****************************************************************************************
+
+5. Equlilbrium index
+
+
+package com.cambridge.Test;
+import java.util.Scanner;
+public class Equilibrium {
+	    public static void main(String[] args) {
+	        Scanner sc = new Scanner(System.in);
+	        System.out.print("enter size of array: ");
+	        int n = sc.nextInt();
+	        int[] numbers = new int[n];
+	        System.out.println("enter array elements:");
+	        for (int i = 0; i < n; i++) {
+	            numbers[i] = sc.nextInt();
+	        }
+	        int totalSum = 0;
+	        for (int num : numbers) {
+	            totalSum += num;
+	        }
+	        int leftSum = 0;
+	        int index = -1;
+	        for (int i = 0; i < numbers.length; i++) {
+	            totalSum -= numbers[i];
+	            if (leftSum == totalSum) {
+	                index = i;
+	                break;
+	            }
+	            leftSum += numbers[i];
+	        }
+	        System.out.println("Equilibrium Index: " + index);
+	    }
+	}
+
